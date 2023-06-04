@@ -8,6 +8,8 @@
 
 * Python 3.9 or over
 
+* Poetry - https://python-poetry.org/
+
 # Building and running the backend Django App
 
 The backend is based on Django (Python based) and uses Postgres for database.
