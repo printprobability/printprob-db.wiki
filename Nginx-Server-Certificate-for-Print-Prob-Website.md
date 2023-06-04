@@ -4,8 +4,4 @@ The CA certificate issued by the PSC for the main print-probablity website resid
 /etc/pki/nginx/cert
 ```
 
-on Vm012 on Bridges.  The name of the certificate file is - 
-
-```
-20220414_vm012_bridges2_psc_edu_cert.cer
-```
+on Vm012 on Bridges.  The name of the certificate file is `server.crt` - this is a link pointing to the right certificate file (the latest one).
