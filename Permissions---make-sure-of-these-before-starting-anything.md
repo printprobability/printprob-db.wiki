@@ -6,7 +6,7 @@ The folder currently has permissions for my username, needs to be changed -
 
 * Front-end deployment artifacts - `/data/vue` - 
 
-* IIIF server
+* IIIF server - on Vm013
 ```
 /ocean/projects/hum160002p/shared/iiif-server/lab-iiif/nginx
 ```
