@@ -57,3 +57,9 @@ select ppp.sequence, ppc.id from pp_character ppc INNER JOIN pp_line ppl ON ppl.
 ```
 
 where `fd706856-5b79-41ea-895c-e5f4776cb02f` is an example `character_run` UUID and `R_uc` is an example `character_class` i.e. upper-case R.
+
+## Find all characters, along with page number and line numbers for given book UUID - slow query
+
+```sql
+SELECT c.*, c.id, c.character_class_id, p.sequence as page, p.side as side, l.sequence as line, c.sequence as character FROM pp_character c INNER JOIN pp_line l ON c.line_id = l.id INNER JOIN pp_page p ON l.page_id = p.id INNER JOIN pp_characterrun cr ON cr.id = c.created_by_run_id INNER JOIN pp_book b ON b.is_eebo_book = false AND b.id = cr.book_id WHERE b.id = 'ceb2aa59-aa2c-461d-a411-76ec72b746d1';
+```
